@@ -1,0 +1,36 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-style: italic; /* ALL TEXT ITALIC */
+}
+
+header {
+    background: #333;
+    color: white;
+    padding: 15px;
+}
+
+.content {
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    body {
+        background-color: lightblue;
+    }
+}
+
+/* Dark Mode */
+.dark {
+    background-color: black;
+    color: white;
+}
+
+/* About Info Styling */
+#aboutInfo {
+    margin-top: 15px;
+    font-weight: bold;
+}
